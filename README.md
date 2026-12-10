@@ -1,7 +1,7 @@
 # GRC Analyst Portfolio
 **Manveer Grewal** — B.S. Information Technology, Cybersecurity Concentration  
 George Mason University | December 2026  
-CompTIA Security+ (In Progress) | Google IT Support Specialist
+CompTIA Security+ | Google IT Support Specialist
 
 ---
 
